@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battleship Game</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>⚓ Battleship Game ⚓</h1>
+      <div class="game-info">Sink all enemy ships to win!</div>
+
+      <div class="stats">
+        <div class="stat-item">Your Hits: <span id="playerHits">0</span></div>
+        <div class="stat-item">
+          Enemy Hits: <span id="computerHits">0</span>
+        </div>
+        <div class="stat-item">Ships Left: <span id="shipsLeft">5</span></div>
+      </div>
+
+      <div class="boards">
+        <div class="board-container">
+          <div class="board-title">Enemy Waters (Click to Attack)</div>
+          <div class="board" id="computerBoard"></div>
+        </div>
+        <div class="board-container">
+          <div class="board-title">Your Fleet (Defend)</div>
+          <div class="board" id="playerBoard"></div>
+        </div>
+      </div>
+
+      <div class="message" id="message"></div>
+
+      <div class="controls">
+        <button onclick="resetGame()">New Game</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
